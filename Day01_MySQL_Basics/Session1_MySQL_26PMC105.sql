@@ -35,7 +35,7 @@ CREATE TABLE book
     publication_year INT CHECK (publication_year >= 1900)
 );
 
-CREATE TABLE member
+CREATE TABLE  member
 (
     member_id INT PRIMARY KEY AUTO_INCREMENT,
 

@@ -25,6 +25,7 @@ This practical session focuses on the fundamentals of MySQL and relational datab
 
 ---
 
+<<<<<<< Updated upstream
 ## 1. Database Creation
 
 **Objective:** Create the college database for storing and managing college-related information.
@@ -158,3 +159,8 @@ After completing this practical, I gained hands-on experience in creating relati
 Successfully completed the MySQL Basics practical by creating the college database, implementing tables and constraints, performing constraint testing, and completing the library database assignment.
 
 **Practical Status: Completed**
+=======
+Successfully created databases and tables,
+implemented SQL constraints, and tested
+database operations.
+>>>>>>> Stashed changes
