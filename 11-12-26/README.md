@@ -40,8 +40,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 **Solution:** INDEXING creates a data structure that helps MySQL locate records more efficiently. In this practical, an index is created on the email column of the student table.
 
 **Expected Result:** The index is created successfully.
+<img width="1340" height="918" alt="Screenshot 2026-12-11 132514" src="https://github.com/user-attachments/assets/c1869177-d5b7-4fa1-964a-53eb7474924e" />
 
-**Screenshot 1 – Index Creation**
 
 ### 3.2 Displaying the Index
 
@@ -51,7 +51,7 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 
 **Expected Result:** The created student email index is displayed.
 
-**Screenshot 2 – Displaying the Index**
+<img width="1312" height="645" alt="Screenshot 2026-12-11 132532" src="https://github.com/user-attachments/assets/5fe5b36a-d95f-45bb-b5f0-c78c6b6b1b13" />
 
 ## 4. DROP INDEX
 
@@ -63,7 +63,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 
 **Expected Result:** The selected index is removed successfully.
 
-**Screenshot 3 – DROP INDEX Operation**
+<img width="1146" height="647" alt="Screenshot 2026-12-11 132538" src="https://github.com/user-attachments/assets/e7f6f540-4899-468c-864b-687c67bf1c10" />
+
 
 ### Verifying the Removed Index
 
@@ -73,7 +74,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 
 **Expected Result:** The previously created student email index is no longer displayed.
 
-**Screenshot 4 – Index Verification After DROP**
+<img width="1087" height="642" alt="Screenshot 2026-12-11 132550" src="https://github.com/user-attachments/assets/3ea46eed-8e88-43e2-ae66-3e1253273e4e" />
+
 
 ## 5. TRUNCATE Operation
 
@@ -85,7 +87,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 
 **Expected Result:** The existing student records are displayed.
 
-**Screenshot 5 – Student Records Before TRUNCATE**
+<img width="1086" height="642" alt="Screenshot 2026-12-11 132601" src="https://github.com/user-attachments/assets/e962340d-5c1d-43ec-b123-891c6c335398" />
+
 
 ### 5.2 Counting Records Before TRUNCATE
 
@@ -111,7 +114,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 
 **Expected Result:** No student records are displayed, and the record count becomes zero.
 
-**Screenshot 6 – Records After TRUNCATE**
+<img width="1182" height="637" alt="Screenshot 2026-12-11 132608" src="https://github.com/user-attachments/assets/fbc237d6-7a5e-4c5b-9e11-44d40851a0cd" />
+
 
 ### 5.5 Verifying the Table Structure
 
@@ -120,8 +124,8 @@ We use MySQL indexing to improve data retrieval, DROP INDEX to remove an existin
 **Explanation:** The table structure is examined to verify that its columns and definitions remain available.
 
 **Expected Result:** The student table structure is displayed even though all records have been removed.
+<img width="1166" height="633" alt="Screenshot 2026-12-11 132617" src="https://github.com/user-attachments/assets/3055640b-fc55-4844-9304-5849a6280e57" />
 
-**Screenshot 7 – Table Structure After TRUNCATE**
 
 ## 6. Difference Between DROP INDEX, TRUNCATE, and DROP TABLE
 
